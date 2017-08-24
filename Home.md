@@ -1,2 +1,2 @@
 Welcome to the ASEdemo wiki!
-<a ref="">link </a>
+<a href="">link </a>
